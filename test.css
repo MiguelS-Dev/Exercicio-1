@@ -1,8 +1,7 @@
 .olhaLa {
     display: flex;
-    flex-direction: column; /* se quiser empilhar elementos */
-    align-items: center;    /* centraliza horizontalmente */
-    border: 3px solid red;
+    flex-direction: column; 
+    align-items: center;    
     border-radius: 10px;
     background-color: rgb(99, 92, 92);
     width: 400px;
@@ -10,11 +9,11 @@
 
 body {
     display: flex;
-    justify-content: center; /* centraliza horizontalmente */
-    align-items: center;     /* centraliza verticalmente */
-    flex-direction: column;  /* empilha elementos */
-    min-height: 50vh;       /* altura da tela */
-    margin: 100;               /* remove margens padrão */
+    justify-content: center; 
+    align-items: center;     
+    flex-direction: column;  
+    min-height: 50vh;       
+    margin: 100;               
     padding: 20px;
 }
 
@@ -24,8 +23,8 @@ p, h1, h3 {
    p, h1, h3 {
     display: flex;
     justify-content: center;
-    color: black;      /* cor */
-    font-weight: bold; /* negrito */
+    color: black;      
+    font-weight: bold; 
 }
     
 }
